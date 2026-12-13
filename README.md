@@ -39,11 +39,12 @@ python3 -m http.server 3000 --directory dist
 
 Danach http://localhost:3000/ aufrufen. Direktes Öffnen von index.html als Datei unterstützt weder ES-Module noch den Service Worker zuverlässig. Für Änderungen den Build wiederholen und alte App-Tabs schließen. Für Tests mit dem iPad ist HTTPS erforderlich.
 
-## GitHub Pages nach Veröffentlichungserlaubnis
+## GitHub Pages
 
-1. Das Repository **klangwerk-codex** auf GitHub anlegen, den Inhalt dieses Verzeichnisses auf main bereitstellen. Keine Sicherungsdateien der Familien hinzufügen.
-2. Unter Settings → Pages als Quelle GitHub Actions wählen. Der Workflow in .github/workflows/pages.yml prüft Pushes und Pull Requests. Er veröffentlicht dabei nichts.
-3. Nach fachlicher Abnahme unter Actions → Klangwerk → Run workflow auf main die Freigabe aktivieren. Dann die Pages-URL mit dem Unterpfad /klangwerk-codex/ prüfen.
-4. Auf dieser dauerhaften Adresse erneut installieren, sichern und offline testen. Keine Nutzerdaten werden zwischen verschiedenen Adressen automatisch übertragen.
+Die Testversion liegt auf dem Branch [main](https://github.com/Voxxxyn/klangwerk-codex). Der Workflow prüft Pushes und Pull Requests. Die öffentliche Bereitstellung wird manuell gestartet.
+
+1. In den [Pages-Einstellungen](https://github.com/Voxxxyn/klangwerk-codex/settings/pages) bei Source **GitHub Actions** wählen.
+2. Unter [Actions → Klangwerk](https://github.com/Voxxxyn/klangwerk-codex/actions/workflows/pages.yml) auf **Run workflow** klicken. Auf main die Option **Öffentliche Pages-Bereitstellung freigegeben** aktivieren und den Lauf starten.
+3. Sobald deploy grün ist, [Klangwerk auf GitHub Pages](https://voxxxyn.github.io/klangwerk-codex/) in Safari öffnen. Profile bei Bedarf per Sicherung übertragen. Die Offline-Dateien auf dieser Adresse neu laden.
 
 [Funktionsstand](STATUS.md) · [Architektur](ARCHITECTURE.md) · [Tests](TESTING.md) · [Weiterentwicklung](ROADMAP.md) · [Änderungen](CHANGELOG.md) · [Lizenzen](ASSET_LICENSES.md)
